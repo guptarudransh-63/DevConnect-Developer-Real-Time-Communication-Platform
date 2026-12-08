@@ -1,0 +1,27 @@
+{
+  "name": "devconnect-platform",
+  "version": "1.0.0",
+  "description": "DevConnect — A Full-Stack Discord-Inspired Real-Time Communication Platform",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "test": "cd backend && npm test",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "discord-clone",
+    "devconnect",
+    "socketio",
+    "real-time",
+    "mongodb",
+    "express",
+    "react",
+    "vite",
+    "tailwind"
+  ],
+  "author": "Antigravity Engineering",
+  "license": "MIT"
+}
